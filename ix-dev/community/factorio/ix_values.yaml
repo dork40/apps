@@ -1,7 +1,7 @@
 images:
   image:
     repository: factoriotools/factorio
-    tag: "stable-2.0.77@sha256:e157a3d8289f905b32e6da535a13775bbc88361e8b583b3963989baf65a9080c"
+    tag: "stable-2.1.24@sha256:a0c019b7608975a58f1694de54a2326e13a5aa2d123c18f48e5396181e366e28"
 
 consts:
   factorio_container_name: factorio

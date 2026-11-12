@@ -1,7 +1,7 @@
 images:
   image:
     repository: ghcr.io/linuxserver/lazylibrarian
-    tag: "39a35970-ls371@sha256:e6146064aa61bdd0482d5844abbeba26622ece06e1f7b0f9eca49db1f94823f3"
+    tag: "7d1914b5-ls396@sha256:8660debb025ca45e5a70bb7a0b9da53f0233188916395db83b8cb6305c6f94dd"
 
 consts:
   lazylibrarian_container_name: lazylibrarian
